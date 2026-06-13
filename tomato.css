@@ -1,0 +1,64 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+    background-color: lightpink;
+}
+.home{
+    display: block;
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+    background-color: lightblue;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 5px 10px;
+    width: fit-content;
+    margin: 10px  auto;
+}
+h1{   
+    font-size: 60px;
+    text-align: center;
+    margin-top: -5px;
+}
+img{
+    border: 2px solid black;
+    height: 350px;
+    width: auto;
+    margin-left: 0 auto;
+}
+h3{
+    font-size: 30px;
+    margin-top: 10px;
+    color: black;
+    margin-bottom: 10px;
+}
+.para{
+    font-size: 27px;
+    margin-top:10px;
+    margin-right: 50px;
+    margin-bottom: 0px;
+}
+h2{
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+li{
+    font-size: 27px;
+}
+.para2{
+    font-size: 27px;
+    display: inline;
+    color: rgb(178, 32, 66);
+    
+}
+.recipe{
+    font-size: 27px;
+    text-decoration: none;
+    background-color: lightgoldenrodyellow;
+    color: black;
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 5px 10px;
+
+}

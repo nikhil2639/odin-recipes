@@ -1,0 +1,35 @@
+*{
+    background: pink;
+    font-family:"Times New Roman", Times, serif;
+}
+#odin-recipes{
+    color: black;
+    font-size: 64px;
+    width: 400px;
+    margin: 0 auto;
+    margin-top: 140px;
+}
+.recipe{
+    display: block;
+    font-size: 25px;
+    color: black;
+   width: 250px;
+    margin: 50px auto;
+    padding: 25px 0;
+    border-radius: 50px;
+    text-decoration: none;
+    text-align: center;
+    border: 2px solid black;
+    /* border-color: black; */
+}
+.lemon{
+    background-color: lightcoral; 
+    /* margin-bottom: 40px; */
+  
+}
+.bread{
+    background-color: lightyellow;   
+}
+.tomato{
+    background-color: lightgreen;   
+}
